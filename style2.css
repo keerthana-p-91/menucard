@@ -1,0 +1,109 @@
+/* style1.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #fff8dc, #ffe4b5);
+    margin: 0;
+    padding: 20px;
+    font-size: medium;
+}
+
+h1 {
+    color: darkred;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px gray;
+}
+
+mark {
+    background-color: gold;
+    color: maroon;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: rgb(0, 128, 32);
+    font-style: italic;
+}
+
+h3 {
+    color: navy;
+    font-size: 28px;
+}
+
+h4 {
+    background-color: maroon;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 250px;
+}
+
+.menu {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+    font-size: medium;
+}
+
+ol {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+}
+
+li {
+    padding: 5px;
+    transition: 0.3s;
+    font-size: large;
+
+}
+
+li:hover {
+    background-color: hsl(275, 100%, 85%);
+    color: darkred;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+img{
+    
+    display: block;
+    width: 350px;
+    height: 220px;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 4px solid maroon;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media screen and (max-width: 768px) {
+    .menu {
+        width: 95%;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+}
+.right-img{
+    width: 300px;
+    height: 200px;
+    float: right;
+    margin: 10px 0 20px 20px;
+    border: 3px solid maroon;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px gray;
+}
